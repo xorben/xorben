@@ -13,7 +13,7 @@ how they work, and occasionally ...putting them back together.
 - Automation & Scripting
 - Kubernetes & Platform Engineering
 - Monitoring & Observability
-- Artificial Intelligence as a sparring partner
+- LLMs as Engineering Tools
 
 ## Currently Building
 
