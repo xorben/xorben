@@ -39,6 +39,26 @@ Probably overengineered at some point.
 - Cyberpunk and science fiction
 - Synthesizers and electronic music
 
+## Human & AI Collaboration
+
+I design my software, make architectural decisions,
+and write the core application code myself.
+
+AI is an integral part of my engineering workflow.
+I use it as a technical sparring partner, code reviewer,
+research assistant, and contributor to selected
+implementation tasks, particularly automated testing.
+
+I review AI-generated code just as I ask AI to review mine.
+All architectural decisions, code integration, and
+responsibility for the resulting software remain with me.
+
+The goal is not to replace engineering with AI,
+but to make engineering more effective through AI.
+
+Less repetitive work. More room for creativity,
+experimentation, and solving interesting problems.
+
 ## Philosophy
 
 Understand it. Build it. Break it. Fix it. Automate it.
