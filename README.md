@@ -1,9 +1,9 @@
-# Hey, I'm xorben.
+# Hey, I'm !xorben.
 
-Software Engineer by profession. Curious tinkerer by nature.
+Software Engineer, Linux Admin, Oracle DBA
 
 I enjoy building things, taking systems apart, understanding
-how they work, and occasionally putting them back together.
+how they work, and occasionally ...putting them back together.
 
 ## Things I Like Working With
 
@@ -13,11 +13,14 @@ how they work, and occasionally putting them back together.
 - Automation & Scripting
 - Kubernetes & Platform Engineering
 - Monitoring & Observability
-- Artificial Intelligence
+- Artificial Intelligence as a sparring partner
 
 ## Currently Building
 
 ### Death Ball Manager
+
+Cybernetic athletes. Brutal matches. Questionable ethics.
+Solid software engineering.
 
 A cyberpunk sports management simulation inspired by
 classic games like Speedball.
@@ -32,6 +35,7 @@ Probably overengineered at some point.
 
 [Explore Death Ball Manager](https://github.com/xorben/deathballmanager)
 
+
 ## Beyond the Code
 
 - Self-hosting and homelab infrastructure
@@ -39,28 +43,7 @@ Probably overengineered at some point.
 - Cyberpunk and science fiction
 - Synthesizers and electronic music
 
-## Human & AI Collaboration
-
-I design my software, make architectural decisions,
-and write the core application code myself.
-
-AI is an integral part of my engineering workflow.
-I use it as a technical sparring partner, code reviewer,
-research assistant, and contributor to selected
-implementation tasks, particularly automated testing.
-
-I review AI-generated code just as I ask AI to review mine.
-All architectural decisions, code integration, and
-responsibility for the resulting software remain with me.
-
-The goal is not to replace engineering with AI,
-but to make engineering more effective through AI.
-
-Less repetitive work. More room for creativity,
-experimentation, and solving interesting problems.
-
 ## Philosophy
 
-Understand it. Build it. Break it. Fix it. Automate it.
-
-There is always something new to learn.
+I like AI, but only as a friend.
+I'm not ready to commit.
