@@ -1,38 +1,46 @@
-# About Me
+# Hey, I'm xorben.
 
-Experienced Software Engineer (M.Sc. in Software Engineering)
-specializing in platform automation, Oracle databases, and
-Unix infrastructure.
+Software Engineer by profession. Curious tinkerer by nature.
 
-Strong background in complex, business-critical enterprise
-environments and modern DevOps practices.
+I enjoy building things, taking systems apart, understanding
+how they work, and occasionally putting them back together.
 
-## Professional Focus
+## Things I Like Working With
 
-- Software Engineering & Architecture
-- Platform Engineering & Automation
-- Oracle Database Engineering
-- Linux & Unix Infrastructure
-- DevOps & Cloud-Native Technologies
+- Python & Software Engineering
+- Linux & Unix
+- Oracle Databases
+- Automation & Scripting
+- Kubernetes & Platform Engineering
 - Monitoring & Observability
+- Artificial Intelligence
 
-## Current Personal Engineering Project
+## Currently Building
 
 ### Death Ball Manager
 
-A long-term, hands-on engineering project combining Python
-application development, modular software architecture,
-automated testing, and cloud-native platform engineering.
+A cyberpunk sports management simulation inspired by
+classic games like Speedball.
 
-The project is under active development and is intended
-to evolve into a containerized workload running on a
-self-hosted Kubernetes cluster.
+Beneath the brutal matches and cybernetic implants lies
+a long-term engineering project exploring application
+architecture, automated testing, containerization,
+Kubernetes, GitOps, and eventually MLOps.
 
-[Explore the project](https://github.com/xorben/deathballmanager)
+Built from scratch. Developed incrementally.
+Probably overengineered at some point.
 
-## Engineering Philosophy
+[Explore Death Ball Manager](https://github.com/xorben/deathballmanager)
 
-- Maintainable and sustainable code
-- Reliable and automated systems
-- Structured technical problem-solving
-- Continuous learning and professional development
+## Beyond the Code
+
+- Self-hosting and homelab infrastructure
+- Retro computing and classic video games
+- Cyberpunk and science fiction
+- Synthesizers and electronic music
+
+## Philosophy
+
+Understand it. Build it. Break it. Fix it. Automate it.
+
+There is always something new to learn.
